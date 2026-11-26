@@ -1,0 +1,58 @@
+
+# ================= PYTHON =================
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+
+# ================= VIRTUAL ENVIRONMENTS =================
+.venv/
+venv/
+env/
+ENV/
+
+# ================= IDE =================
+.vscode/
+.idea/
+
+# ================= ENVIRONMENT VARIABLES / SECRETS =================
+.env
+.env.*
+!.env.example
+
+# ================= DATABASE =================
+*.db
+*.sqlite
+*.sqlite3
+
+# ================= OS FILES =================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ================= PYTEST / COVERAGE =================
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# ================= JUPYTER =================
+.ipynb_checkpoints/
+
+# ================= LOGS =================
+*.log
+
+# ================= LARGE DATASET =================
+data/creditcard.csv
+
+# ================= NESTED DUPLICATE PROJECT =================
+credit-card-fraud-detection/
+
+# ================= BUILD / DISTRIBUTION =================
+dist/
+build/
+*.egg-info/
+
+# ================= TEMPORARY FILES =================
+*.tmp
+*.bak
